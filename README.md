@@ -33,6 +33,6 @@ If you wish to use our notebook actively and need to update the dataset then fol
 - In running our notebook , it will install dependencies
 
 
-### Final step (no matter if it is a simple and advanced)
+### Final step (no matter if it is a simple and advanced method)
 
 - Run `notebook.ipynb` , to see all graphs and use the two predictive models
