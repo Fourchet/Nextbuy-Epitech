@@ -6,12 +6,15 @@ If you simply wish to try our notebook and don't need to update the dataset, fol
 ### Step 1: Download files
 
 - Clone the repository
-- Download the ressource files:
-	- [aisles.csv](./datasets-project/datasets/aisles.csv)
-	- [departments.csv](./datasets-project/datasets/departments.csv)
-	- [order_products.csv](./datasets-project/datasets/order_products.csv)
-	- [orders.csv](./datasets-project/datasets/orders.csv)
-	- [products.csv](./datasets-project/datasets/products.csv)
+- Import your csv files into a path `datasets-project/datasets/{csvfiles.csv}`
+- the files should get the same name as written here and exact columns:
+	- `aisles.csv` -> aisle_id(Aisle's unique identifier), aisle(Aisle's name)
+	- `departments.csv` -> department_id(Department's unique identifier), department(Department's name)
+	- `order_products.csv`-> order_id(Order's unique identifier), product_id, add_to_cart_order (Product's order position in the cart (1 = first added)), reordered(Binary flag (1 = already ordered before, 0 = first time ordered))
+	- `orders.csv` -> order_id(Order's unique identifier), user_id(User's unique identifier), order_number(User's order sequence number (1 = first order)), order_dow(Order's day of week (0 = Sunday)), order_hour_of_day(Order's hour of the day (0-23)), days_since_prior_order
+	- `products.csv` -> product_id(Product's unique identifier), product_name(Product's name), aisle_id, department_id
+
+Or just download our own csv files and put them in the path `datasets-project/datasets/{csvfiles.csv}` : https://drive.google.com/drive/folders/1ACpJxKrmsWZRo9jmSRs95eCHJmO8h_iD?usp=drive_link
 
 
 ### Step 2: Create the Python Virtual Environment 
